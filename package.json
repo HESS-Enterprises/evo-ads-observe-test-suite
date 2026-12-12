@@ -19,7 +19,7 @@
     "minimist": "1.2.5",
     "moment": "2.29.4",
     "mysql": "2.18.0",
-    "node-fetch": "2.6.7",
+    "node-fetch": "2.7.0",
     "uuid": "11.1.1"
   }
 }
